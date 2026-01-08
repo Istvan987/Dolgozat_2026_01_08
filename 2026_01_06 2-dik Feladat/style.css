@@ -1,0 +1,81 @@
+body {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    color: beige;
+    font-size: 10px;
+    margin: 0px;
+    padding: 0px;
+    background: url(kepek/black.png);
+}
+
+main{
+    max-width: 900px;
+    width: 90%;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+    "header"
+    "nav"
+    "article"
+    "footer";
+    margin : 0 auto;
+    background-color: rgb(80, 80, 80);
+}
+header{
+    grid-area: header;
+    background : url(kepek/game.jpg);
+    height: 300px;
+    background-size: cover;
+}
+nav{
+    grid-area: nav;
+    color: lightgray;
+}
+
+article{
+    grid-area: article;
+    background-color: rgb(96, 95, 93);
+}
+
+footer{
+    grid-area: footer;
+    text-align: center;
+}
+
+nav>ul{
+    text-decoration: none;
+}
+
+nav>ul>li{
+    display: inline;
+    padding: 2vw;
+}
+
+nav>ul>li>a{
+    text-decoration: none;
+    color: beige;
+}
+
+nav>ul>li>a:hover{
+    color: orange;
+}
+
+article>p{
+    text-align: justify;
+    font-size: 10px;
+}
+
+article>h2{
+    font-size: 15px;
+}
+
+article>img{
+    float: right;
+    width: 30%;
+    padding: 20px;
+}
+
+article>ul>li{
+    list-style: square;
+}
+

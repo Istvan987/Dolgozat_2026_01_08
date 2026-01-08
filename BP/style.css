@@ -1,0 +1,93 @@
+#nagyito svg{
+    width: 20px;
+    height: auto;
+}
+
+main{
+    background-color: #cfc6b5;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+    "header header"
+    "nav nav"
+    "aside article"
+    "footer footer"
+    ;
+    border: #506a85 solid 1px;
+    width : 80%;
+    margin-left : auto;
+    margin-right: auto;
+}
+
+body{
+    background-image: url(kepek/v3.jpg);
+}
+
+header{
+    grid-area: header;
+    background-color: #506a85;
+}
+
+nav{
+    grid-area: nav;
+    background-color: #cfc6b5;
+    color: #456280;
+}
+
+aside{
+    grid-area: aside;
+    background-color: #cfc6b5;
+    color: #506a85;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+article{
+    grid-area: article;
+    background-color: #cfc6b5;
+    color: #506a85;
+    text-align: center;
+    padding: 20px;
+}
+
+footer{
+    grid-area: footer;
+    background-color: #506a85;
+    color: #dad5ca;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+#nagyito{
+    background-color:#506a85;
+}
+
+aside img{
+    border: 5px solid #506a85;
+    width: 80%;
+    height: auto;
+}
+
+article>table{
+    border: 2px solid #506a85;
+    border-collapse: collapse;
+  }
+
+table, td, th{
+    border: 2px solid #506a85;
+}
+
+tr:nth-child(odd){
+    background-color: white;
+    color: #456280;
+}
+tr:nth-child(even){
+    background-color: #cfc6b5;
+    color: #456280;
+}
+
+td, th{
+    padding : 5px;
+}
